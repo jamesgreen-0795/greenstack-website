@@ -3,32 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Greenstack Ltd</title>
-<meta name="description" content="Greenstack Ltd builds and runs software products and provides IT services.">
-<style>
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d2a22;background:#f6f8f6;line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:72px 24px 48px}
-h1{font-size:2.4rem;margin:0 0 8px;color:#1f6b45}
-.lead{font-size:1.2rem;margin:0 0 40px;color:#3d4d43}
-h2{font-size:1.1rem;margin:32px 0 8px}
-a{color:#1f6b45}
-footer{max-width:720px;margin:0 auto;padding:24px;border-top:1px solid #d6ded8;font-size:.85rem;color:#5a6a60}
-</style>
+<title>Greenstack Ltd · Software, cloud and DevOps for small organisations</title>
+<meta name="description" content="Greenstack Ltd builds and runs software products, and provides software development, cloud and DevOps, and IT consultancy for small organisations and charities.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f7f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1310" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/greenstack-icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/IBMPlexSans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexSans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<main>
-<h1>Greenstack Ltd</h1>
-<p class="lead">We build and run software products and online services, and provide IT consultancy.</p>
-<h2>Products</h2>
-<p><a href="https://keptcivil.co.uk">Kept Civil</a> helps separated parents keep email with an ex-partner calm and focused on what matters.</p>
-<h2>Services</h2>
-<p>Software development, cloud and DevOps, and IT consultancy for small organisations and charities.</p>
-<h2>Contact</h2>
-<p><a href="mailto:admin@jamesgreen.pro">admin@jamesgreen.pro</a></p>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Greenstack home">
+      <img class="logo-light" src="/assets/greenstack-logo.svg" alt="Greenstack" width="175" height="32">
+      <img class="logo-dark" src="/assets/greenstack-logo-reversed.svg" alt="Greenstack" width="175" height="32">
+    </a>
+    <nav aria-label="Main">
+      <a class="extra" href="#products">Products</a>
+      <a class="extra" href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="eyebrow">Software, cloud and DevOps</p>
+    <h1>Built properly, kept running.</h1>
+    <p class="lead">Greenstack builds and runs its own software products, and helps small organisations and charities build, host and look after theirs.</p>
+    <div class="buttons">
+      <a class="button" href="mailto:admin@jamesgreen.pro">Get in touch</a>
+      <a class="button secondary" href="#services">What we do</a>
+    </div>
+
+    <section id="products" aria-labelledby="products-h">
+      <h2 id="products-h">Products</h2>
+      <p>Services we build and run ourselves.</p>
+      <div class="grid two">
+        <div class="card">
+          <span class="tag">LIVE</span>
+          <h3><a href="https://keptcivil.co.uk">Kept Civil</a></h3>
+          <p>Helps separated parents keep email with an ex-partner calm and focused on what matters. It takes out the blame and keeps every practical detail.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-h">
+      <h2 id="services-h">Services</h2>
+      <p>For small organisations and charities that need technical work done well, without an in-house team.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Software development</h3>
+          <p>Websites, web apps and small tools, built to be secure and easy to keep running.</p>
+        </div>
+        <div class="card">
+          <h3>Cloud and DevOps</h3>
+          <p>Hosting, infrastructure as code, monitoring and backups, set up and documented so you're not left depending on one person.</p>
+        </div>
+        <div class="card">
+          <h3>IT consultancy</h3>
+          <p>Plain-English advice on domains, email, security and suppliers, and help when something has gone wrong.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="why-h">
+      <h2 id="why-h">Why Greenstack</h2>
+      <p>A small company, so you deal with the person doing the work.</p>
+      <ul class="facts">
+        <li>Senior DevOps engineer, AWS Certified DevOps Engineer – Professional</li>
+        <li>Long-standing member of BCS, The Chartered Institute for IT</li>
+        <li>Registered with the ICO for data protection</li>
+        <li>Professional indemnity, public liability and cyber insurance</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>Email is the best way to reach us.</p>
+      <p><a href="mailto:admin@jamesgreen.pro">admin@jamesgreen.pro</a></p>
+    </section>
+  </div>
 </main>
-<footer>
-Greenstack Ltd is a private limited company registered in England and Wales, company number 17641083.
-<a href="/company.html">Registered office and company details</a>.
+
+<footer class="site">
+  <div class="wrap">
+    <span>Greenstack Ltd is a private limited company registered in England and Wales, company number 17641083.</span>
+    <span><a href="/company.html">Company details</a></span>
+  </div>
 </footer>
 </body>
 </html>
